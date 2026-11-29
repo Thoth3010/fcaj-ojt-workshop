@@ -19,7 +19,7 @@ chapter: false
 
 &emsp; **Chuyên ngành:** Trí tuệ nhân tạo (Artificial Intelligence - AI)
 
-&emsp; **Lớp:** `[TODO - Viết lại sau: Điền mã lớp FCAJ của bạn]`
+&emsp; **Lớp:** FCAJ - FPT - Season 4
 
 &emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Việt Nam
 
@@ -27,11 +27,7 @@ chapter: false
 
 &emsp; **Thời gian thực tập:** Từ ngày 14/09/2026 đến ngày 14/12/2026
 
-![Ảnh đại diện sinh viên](/images/avatar.png)
-
-{{% notice info %}}
-📝 **Ghi chú cập nhật:** Bạn nhớ thay thế ảnh đại diện tại `static/images/avatar.png` bằng ảnh chân dung cá nhân và cập nhật mã lớp FCAJ ở trên nếu có nhé.
-{{% /notice %}}
+<img src="/images/avatar.jpg" alt="Ảnh đại diện sinh viên" width="270">
 
 ---
 

@@ -19,7 +19,7 @@ chapter: false
 
 &emsp; **Major:** Artificial Intelligence (AI)
 
-&emsp; **Class / Batch:** `[TODO - Update later: Enter your FCAJ class/batch code]`
+&emsp; **Class:** FCAJ - FPT - Season 4
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
@@ -27,11 +27,7 @@ chapter: false
 
 &emsp; **Internship Duration:** From 14/09/2026 to 14/12/2026
 
-![Student Profile Picture](/images/avatar.png)
-
-{{% notice info %}}
-📝 **Update Note:** Remember to replace `static/images/avatar.png` with your personal portrait photo and fill in your FCAJ batch code above if applicable.
-{{% /notice %}}
+<img src="/images/avatar.jpg" alt="Student profile picture" width="270">
 
 ---
 
