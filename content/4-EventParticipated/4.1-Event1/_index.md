@@ -53,13 +53,11 @@ I connected the example with the AI Agent Challenge. Before choosing a model, I 
 
 #### Event Photographs
 
-The team lead shared the talk photographs and group photo in this section.
+The team lead shared the talk photographs in this section.
 
 {{< event-photo src="images/4-EventParticipated/tu-lieu/buildrathon/IMG_6071.jpg" alt="A speaker presenting to attendees at Buildrathon Kickoff." caption="A speaker presenting to attendees at Buildrathon Kickoff." >}}
 
 {{< event-photo src="images/4-EventParticipated/tu-lieu/buildrathon/IMG_6078.jpg" alt="The Market Slack Bot architecture slide, from request intake to processing and context storage." caption="The Market Slack Bot architecture slide, from request intake to processing and context storage." >}}
-
-{{< event-photo src="images/4-EventParticipated/tu-lieu/buildrathon/IMG_6089.jpg" alt="Group photo of Buildrathon Kickoff attendees." caption="Group photo of Buildrathon Kickoff attendees." >}}
 
 ---
 

@@ -53,13 +53,11 @@ Mình liên hệ ví dụ này với phần thực hành AI Agent Challenge. Khi
 
 #### Ảnh tư liệu chương trình
 
-Ảnh phiên trình bày và ảnh nhóm trong phần này do lead chia sẻ.
+Ảnh phiên trình bày trong phần này do lead chia sẻ.
 
 {{< event-photo src="images/4-EventParticipated/tu-lieu/buildrathon/IMG_6071.jpg" alt="Phần trình bày trước người tham dự tại Buildrathon Kickoff." caption="Phần trình bày trước người tham dự tại Buildrathon Kickoff." >}}
 
 {{< event-photo src="images/4-EventParticipated/tu-lieu/buildrathon/IMG_6078.jpg" alt="Slide kiến trúc Market Slack Bot, từ kênh tiếp nhận yêu cầu đến phần xử lý và lưu ngữ cảnh." caption="Slide kiến trúc Market Slack Bot, từ kênh tiếp nhận yêu cầu đến phần xử lý và lưu ngữ cảnh." >}}
-
-{{< event-photo src="images/4-EventParticipated/tu-lieu/buildrathon/IMG_6089.jpg" alt="Ảnh nhóm người tham dự Buildrathon Kickoff." caption="Ảnh nhóm người tham dự Buildrathon Kickoff." >}}
 
 ---
 
