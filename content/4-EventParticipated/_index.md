@@ -14,7 +14,7 @@ Below is the summary of **3 AWS technical & community events** attended during t
    - *Date & Time:* 09:00 – 11:20, September 26, 2026 | *Role:* Attendee
    - *Check-in Photo:* Attached clear face check-in photo (`event1-checkin.jpg`)
 
-2. **[Event 2 - AWS Cloud & AI Day Hanoi 2026](4.2-Event2/)**
+2. **[Event 2 - AWS Cloud & AI Day Hanoi 2026 — Bitexco Watch Party, Ho Chi Minh City](4.2-Event2/)**
    - *Date:* September 29, 2026 | *Role:* Attendee
    - *Check-in Photo:* Attached clear face + badge check-in photo (`event2-checkin.jpg`)
 

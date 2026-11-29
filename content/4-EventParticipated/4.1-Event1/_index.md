@@ -10,6 +10,7 @@ pre: " <b> 4.1. </b> "
 
 - **Event Name:** Kick-off FCAJ Buildathon 2026
 - **Date & Time:** 09:00 – 11:20, September 26, 2026
+- **Venue:** Bitexco Financial Tower, Ho Chi Minh City
 - **Format:** In-person
 - **Role:** Attendee
 
@@ -32,11 +33,33 @@ pre: " <b> 4.1. </b> "
 - **Cloud & AI Career Insights (Talkshow & Q&A):** Gained practical perspectives from AWS practitioners on how organizations adopt AWS and Agentic AI to solve business problems, along with actionable advice on AWS certifications, foundational cloud skills, and hands-on portfolio building.
 - **Hands-on Practice (*AI Agent Challenge*):** Built a working AI mini-solution on AWS with mentor guidance, applying **Prompt Engineering**, **RAG**, **Knowledge Bases**, and **AI Agents** to ground model outputs in relevant knowledge.
 
+#### Speakers and kickoff goals
+
+Nguyen Gia Hung from AWS introduced the Buildrathon goals and how the program connects cloud and AI learning with a practical challenge. Bui Nhat Truong from CMC Global then presented the **Market Slack Bot** example. The two talks moved from defining a problem to organizing the components of an AI application.
+
+#### Market Slack Bot architecture example
+
+The diagram showed Slack as the entry point for messages and mentions. Socket Mode forwarded events to the processing flow. The design also included a response gate, a processing component using Claude Code, and a place to retain context across turns. Scheduled work and internal API integrations appeared as separate components.
+
+I connected the example with the AI Agent Challenge. Before choosing a model, I can sketch how requests enter a system, work out what data reaches the model, and identify where to validate a response before sending it. That breakdown also gives a team clearer boundaries for dividing and testing the work.
+
 ---
 
-### Check-in Photo (Clear Face Proof)
+### Attendance Evidence
 
-![Check-in Event 1 - Kick-off FCAJ Buildathon 2026](/images/4-EventParticipated/event1-checkin.jpg)
+#### Personal Check-in Photo
+
+{{< event-photo src="images/4-EventParticipated/event1-checkin.jpg" alt="Personal check-in at Buildrathon Kickoff on 26 September 2026, with the event backdrop behind me." caption="Personal check-in at Buildrathon Kickoff on 26 September 2026, with the event backdrop behind me." >}}
+
+#### Event Photographs
+
+The team lead shared the talk photographs and group photo in this section.
+
+{{< event-photo src="images/4-EventParticipated/tu-lieu/buildrathon/IMG_6071.jpg" alt="A speaker presenting to attendees at Buildrathon Kickoff." caption="A speaker presenting to attendees at Buildrathon Kickoff." >}}
+
+{{< event-photo src="images/4-EventParticipated/tu-lieu/buildrathon/IMG_6078.jpg" alt="The Market Slack Bot architecture slide, from request intake to processing and context storage." caption="The Market Slack Bot architecture slide, from request intake to processing and context storage." >}}
+
+{{< event-photo src="images/4-EventParticipated/tu-lieu/buildrathon/IMG_6089.jpg" alt="Group photo of Buildrathon Kickoff attendees." caption="Group photo of Buildrathon Kickoff attendees." >}}
 
 ---
 

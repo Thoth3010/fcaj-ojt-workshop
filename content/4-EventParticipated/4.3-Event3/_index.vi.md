@@ -10,6 +10,7 @@ pre: " <b> 4.3. </b> "
 
 - **Tên sự kiện:** AWS First Cloud AI Journey Community Day 2026
 - **Thời gian:** 09:00 – 12:00, ngày 31/10/2026
+- **Địa điểm:** Tầng 26, Bitexco Financial Tower, 2 Hải Triều, TP.HCM
 - **Hình thức:** Tham dự trực tiếp (In-person)
 - **Vai trò tham gia:** Người tham dự (Attendee)
 
@@ -36,11 +37,36 @@ pre: " <b> 4.3. </b> "
   - Tham khảo góc nhìn từ cả giảng viên lẫn thực tập sinh đi trước về cách biến kiến thức nền trên trường thành sản phẩm chạy thật trên AWS trong 3 tháng OJT.
 - **Xây dựng thói quen Open Source:** Hiểu quy trình bắt đầu đóng góp mã nguồn mở từ những bước nhỏ và cách duy trì sự ổn định lâu dài để phát triển kỹ năng kỹ thuật.
 
+#### Ghi chú từ các phiên chia sẻ
+
+- **Bắt đầu học AWS.** Trần Minh Tuấn giới thiệu ba nguồn để học theo nhu cầu. AWS Study Group có hướng dẫn và bài lab từ cộng đồng, AWS Skill Builder cung cấp nội dung học theo lộ trình, còn AWS Builder Center là nơi tìm các bài viết và kinh nghiệm triển khai.
+- **Tổ chức công việc khi dùng AI hỗ trợ lập trình.** Trong phiên Software Factories, Henry Đức Bùi mô tả cách nhóm dùng một thư mục chung để lưu hướng dẫn, bối cảnh và thông tin về các repo. Nhóm còn dùng lại kết quả kiểm thử khi đầu vào liên quan không đổi và chạy lại khi có thay đổi. Mình rút ra rằng việc chuẩn bị bối cảnh và kiểm chứng kết quả cũng cần được thiết kế ngay từ đầu.
+- **Serverless và xử lý bất đồng bộ.** Phần Lambda Web Functions giúp mình phân biệt bài toán xử lý HTTP với bài toán chạy tác vụ nền. Ví dụ Amazon SQS nối trực tiếp với phần AI mình làm trong SEAL. API có thể nhận bài nộp và đưa việc vào hàng đợi, còn worker chấm bài theo nhịp riêng. Khi gặp lỗi, cần theo dõi trạng thái job và kiểm tra cả các lần thử lại.
+- **Đóng góp mã nguồn mở.** Hùng Trần minh họa cách chọn issue có phạm vi nhỏ và tiêu chí rõ ràng để dễ đọc mã nguồn, tái hiện vấn đề và gửi thay đổi đầu tiên. Đây cũng là cách mình có thể áp dụng khi muốn làm quen với một repo mới trong nhóm.
+
 ---
 
-### Hình ảnh check-in rõ mặt chứng minh tham gia
+### Minh chứng tham dự
 
-![Check-in Event 3 - AWS First Cloud AI Journey Community Day 2026](/images/4-EventParticipated/event3-checkin.jpg)
+#### Ảnh check-in cá nhân
+
+{{< event-photo src="images/4-EventParticipated/event3-checkin.jpg" alt="Ảnh check-in cá nhân tại Community Day ngày 31/10/2026, với slide Amazon Simple Queue Service phía sau." caption="Ảnh check-in cá nhân tại Community Day ngày 31/10/2026, với slide Amazon Simple Queue Service phía sau." >}}
+
+#### Ảnh tư liệu chương trình
+
+Ảnh poster, phiên trình bày và ảnh nhóm trong phần này do lead chia sẻ.
+
+{{< event-photo src="images/4-EventParticipated/tu-lieu/community-day-2026/poster.png" alt="Poster giới thiệu AWS First Cloud AI Journey Community Day 2026." caption="Poster giới thiệu AWS First Cloud AI Journey Community Day 2026." >}}
+
+{{< event-photo src="images/4-EventParticipated/tu-lieu/community-day-2026/group-check-in.jpg" alt="Ảnh nhóm người tham dự FCAJ Community Day tại Bitexco." caption="Ảnh nhóm người tham dự FCAJ Community Day tại Bitexco." >}}
+
+{{< event-photo src="images/4-EventParticipated/tu-lieu/community-day-2026/opening-learning-resources.jpg" alt="Slide phiên mở đầu giới thiệu các nguồn học và bài lab AWS." caption="Slide phiên mở đầu giới thiệu các nguồn học và bài lab AWS." >}}
+
+{{< event-photo src="images/4-EventParticipated/tu-lieu/community-day-2026/henry-control-workspace.jpg" alt="Sơ đồ không gian làm việc chung trong phiên Software Factories." caption="Sơ đồ không gian làm việc chung trong phiên Software Factories." >}}
+
+{{< event-photo src="images/4-EventParticipated/tu-lieu/community-day-2026/thinh-nguyen-lambda.jpg" alt="Phần trình bày về AWS Lambda Web Functions." caption="Phần trình bày về AWS Lambda Web Functions." >}}
+
+{{< event-photo src="images/4-EventParticipated/tu-lieu/community-day-2026/hung-tran-first-issues.jpg" alt="Slide minh họa cách tìm issue phù hợp khi bắt đầu đóng góp mã nguồn mở." caption="Slide minh họa cách tìm issue phù hợp khi bắt đầu đóng góp mã nguồn mở." >}}
 
 ---
 

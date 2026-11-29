@@ -14,7 +14,7 @@ Dưới đây là tổng hợp **3 sự kiện chuyên môn & cộng đồng AWS
    - *Thời gian:* 09:00 – 11:20, ngày 26/09/2026 | *Vai trò:* Người tham dự (Attendee)
    - *Trạng thái minh chứng:* Đã đính kèm ảnh check-in rõ mặt (`event1-checkin.jpg`)
 
-2. **[Event 2 - AWS Cloud & AI Day Hanoi 2026](4.2-Event2/)**
+2. **[Event 2 - AWS Cloud & AI Day Hanoi 2026 — Watch Party tại Bitexco, TP.HCM](4.2-Event2/)**
    - *Thời gian:* Ngày 29/09/2026 | *Vai trò:* Người tham dự (Attendee)
    - *Trạng thái minh chứng:* Đã đính kèm ảnh check-in rõ mặt kèm thẻ tên (`event2-checkin.jpg`)
 
